@@ -1,0 +1,63 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Diaa Cinema | منصة المشاهدة الاحترافية</title>
+    <link rel="stylesheet" href="master.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="home-page">
+        <nav id="navbar">
+            <div class="nav-logo">
+                <span class="animated-name">Mohamed Diaa</span> <span class="cinema-word">CINEMA</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" onclick="window.scrollTo(0,0)">الرئيسية</a>
+            </div>
+        </nav>
+
+        <header id="banner" class="banner">
+            <div class="banner-content">
+                <h1 id="banner-title">جاري التحميل...</h1>
+                <div class="banner-buttons">
+                    <button class="banner-button play-btn">▶ تشغيل</button>
+                </div>
+                <p id="banner-desc" class="banner-description"></p>
+            </div>
+            <div class="banner-fadeBottom"></div>
+        </header>
+
+        <main id="rows-container"></main>
+    </div>
+
+    <div id="watch-page" class="watch-page hidden">
+        <div class="watch-header">
+            <button id="back-btn" class="back-btn">⬅ العودة للرئيسية</button>
+            <h2 id="watch-title">اسم العمل</h2>
+        </div>
+        
+        <div class="player-container">
+            <iframe id="video-player" src="" allowfullscreen frameborder="0"></iframe>
+        </div>
+
+        <div class="watch-details">
+            <p id="watch-desc" class="watch-desc"></p>
+            
+            <div id="tv-controls" class="tv-controls hidden">
+                <h3>اختر الموسم والحلقة:</h3>
+                <div class="season-selector-container">
+                    <label>الموسم: </label>
+                    <select id="season-selector"></select>
+                </div>
+                <div id="episodes-list" class="episodes-list">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
